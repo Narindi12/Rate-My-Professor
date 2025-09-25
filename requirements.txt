@@ -1,0 +1,2 @@
+# No external dependencies required for Update 2
+# (Python stdlib: csv, sqlite3)

@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Envs
+.venv/
+venv/
+
+# DB & data artifacts
+db/*.db
+*.sqlite
